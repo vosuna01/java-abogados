@@ -87,3 +87,11 @@ html{scroll-padding-bottom:90px}
 footer{padding-bottom:calc(60px + 3rem)}footer img{width:116px;margin:0 calc(100% - 116px) 8px 0}
 }
 @media print{.mostrador,.espiral,.menu{display:none}.pared,.cabecera,footer{background:none;color:#000;min-height:0}.letras,.logo,footer img{filter:invert(1)}.logo,footer img{filter:none}}
+
+/* Correcciones de la auditoria: letra grande, impresion, foco y menos movimiento */
+.boton:focus-visible{outline-color:var(--negro)}
+.legal h1+p:not(.aviso){margin-top:20px}
+@media(max-width:40em){.areas div{grid-template-columns:1fr}}
+@media(max-width:19em){html{scroll-padding-bottom:0}.mostrador{position:static}.pared{min-height:0}.areas{padding-top:72px}footer{padding-bottom:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.mostrador:not(.solo-movil){display:grid;position:static;background:none;color:#000;min-height:0}.mostrador:not(.solo-movil) span{display:block}.mostrador b{color:#000}.boton{background:none;color:#000;border:1px solid}}
